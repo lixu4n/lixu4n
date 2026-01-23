@@ -6,7 +6,7 @@
 👾 Currently plotting.....
 
 
-👾 In the meantime find my portfolio here: [portfolio](https://lixu4n.github.io/Celeste/)
+👾 In the meantime find my portfolio here: [portfolio](https://celeste-duguay.vercel.app/)
 
 
 #### I have experience with:
