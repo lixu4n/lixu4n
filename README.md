@@ -1,9 +1,9 @@
 
 # Céleste Duguay
 
- I am studying Computer Science at the University of Ottawa and I am also pursuing an additional minor in Digital Humanities which expanded my interests in multimedia tools and intercept of culture and data. 
+I am a recent cs grad with diverse experience from various industries. 
 
-👾 Currently plotting.....
+👾 Currently plotting
 
 
 👾 In the meantime find my portfolio here: [portfolio](https://celeste-duguay.vercel.app/)
