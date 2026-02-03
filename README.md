@@ -25,8 +25,9 @@ I am a recent cs grad with diverse experience from various industries.
 
 
 
-[![portfolio](https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://lixu4n.github.io/Celeste/)
+[![portfolio](https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://celeste-duguay.vercel.app/)
 [![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/celesteduguay)
-[![Outlook](https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:cdugu093@uottawa.ca)
+
+Reach me at duguay.celeste@gmail.com
 
 <p> @lixu4n on Github</p>
