@@ -6,7 +6,9 @@ I am a recent cs grad with diverse experience from various industries.
 👾 Currently plotting
 
 
-👾 In the meantime find my portfolio here: [portfolio](https://celeste-duguay.vercel.app/)
+👾 In the meantime view my portfolio <a href="https://celeste-duguay.vercel.app/" target="_blank">
+  here
+</a>
 
 
 #### I have experience with:
