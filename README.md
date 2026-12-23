@@ -1,10 +1,9 @@
 
 # Céleste Duguay
 
-I'm a recent cs grad with diverse experience from various industries. 
+I'm a recent cs grad with experience in consulting & swe
 
 👾 Currently building at Shopify
-
 
 👾 View my portfolio <a href="https://celeste-duguay.vercel.app/" target="_blank">
   here
